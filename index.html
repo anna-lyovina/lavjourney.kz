@@ -409,6 +409,7 @@
             <li>Зачем я здесь?</li>
             <li>Зачем всё это?</li>
           </ul>
+          <div class="crisis-column">
           <div class="crisis-text-container" edicontent_id="tak-viflyadit-zvuchit-i-oshushayetsya">
           <p>Добро пожаловать в середину жизни.</p>
             <p>То, что всегда мотивировало, больше не работает. Как раньше – не получается. Хочется вернуть всё, как было, но не выходит.</p>
@@ -424,6 +425,7 @@
               <a href="https://t.me/anna_lyovina_psyche?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5,%20%D1%81%D0%B2%D1%8F%D0%B7%D1%8B%D0%B2%D0%B0%D1%8E%D1%81%D1%8C%20%D1%87%D0%B5%D1%80%D0%B5%D0%B7%20%D1%81%D0%B0%D0%B9%D1%82" class="msg-outline" target="_blank" rel="noopener noreferrer"><i class="fab fa-telegram"></i><span>Telegram</span></a>
               <a href="https://wa.me/77067471227?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5,%20%D1%81%D0%B2%D1%8F%D0%B7%D1%8B%D0%B2%D0%B0%D1%8E%D1%81%D1%8C%20%D1%87%D0%B5%D1%80%D0%B5%D0%B7%20%D1%81%D0%B0%D0%B9%D1%82" class="msg-outline" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i><span>WhatsApp</span></a>
             </div>
+          </div>
           </div>
         </div>
         
@@ -718,6 +720,8 @@
       transform: translateY(-2px);
     }
     .msg-pair { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+    /* правая колонка блока про середину жизни: текст из админки плюс кнопки под ним */
+    .crisis-column { display: flex; flex-direction: column; }
     @media (max-width: 520px) {
       .msg-pair { flex-direction: column; align-items: stretch; }
     }
